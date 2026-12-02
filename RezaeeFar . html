@@ -1,19 +1,157 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Potato Field </title>
+    <title>Potato Field</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #c8edb9;
+            color: #315b38;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 30px 10px;
+            background-color: #8bcf79;
+        }
+
+        h1 {
+            font-size: 35px;
+        }
+
+        .sky {
+            background-color: #bde7f5;
+            height: 150px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sun {
+            font-size: 55px;
+            position: absolute;
+            right: 15%;
+            top: 20px;
+        }
+
+        .cloud {
+            font-size: 40px;
+            position: absolute;
+            animation: moveCloud 10s linear infinite;
+        }
+
+        .cloud.one {
+            left: 10%;
+            top: 30px;
+        }
+
+        .cloud.two {
+            left: 60%;
+            top: 80px;
+            animation-delay: 3s;
+        }
+
+        @keyframes moveCloud {
+            0% { transform: translateX(-30px); }
+            50% { transform: translateX(40px); }
+            100% { transform: translateX(-30px); }
+        }
+
+        .farm {
+            background-color: #795438;
+            padding: 35px 15px;
+            margin: 25px auto;
+            width: 80%;
+            max-width: 650px;
+            border: 8px solid #537d3e;
+            border-radius: 20px;
+            box-shadow: 0 8px 0 #5b422c;
+        }
+
+        .potato {
+            display: inline-block;
+            font-size: 48px;
+            margin: 12px;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        .potato:nth-child(even) {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        .grass {
+            font-size: 35px;
+            margin: 15px;
+        }
+
+        .farmers {
+            padding: 25px;
+        }
+
+        .farmer {
+            display: inline-block;
+            background-color: #fff;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 15px;
+            font-size: 35px;
+            box-shadow: 0 4px 8px #a5c99a;
+        }
+
+        footer {
+            background-color: #537d3e;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Welcome to Potato Field! </h1>
-
-    <p>Welcome to our little potato farm!</p>
-
-    <h2>Meet our farmers </h2>
-
+    <header>
+        <h1>Welcome to Potato Field!</h1>
+        <p>Welcome to my little potato farm!</p>
+    </header>
+    <div class="sky">
+        <div class="sun">☀️</div>
+        <div class="cloud one">☁️</div>
+        <div class="cloud two">☁️</div>
+    </div>
+    <h2>🌱 Our Little Farm 🌱</h2>
+    <p>Look at our potatoes growing!</p>
+    <div class="grass">🌿 🌱 🌿 🌱 🌿</div>
+    <div class="farm">
+        <span class="potato">🥔</span>
+        <span class="potato">🥔</span>
+        <span class="potato">🥔</span>
+        <br>
+        <span class="potato">🥔</span>
+        <span class="potato">🥔</span>
+        <span class="potato">🥔</span>
+    </div>
+    <div class="grass">🌱 🌿 🌱 🌿 🌱</div>
+    <h2>Meet Our Farmers</h2>
     <p>Three friends, one little farm!</p>
-
+    <div class="farmers">
+        <div class="farmer">👩‍🌾<p>Farmer 1</p></div>
+        <div class="farmer">👨‍🌾<p>Farmer 2</p></div>
+        <div class="farmer">👩‍🌾<p>Farmer 3</p></div>
+    </div>
+    <footer>
+        <p>Created by Maede </p>
+        <p>Our little farm, our big dreams!</p>
+    </footer>
 </body>
 </html>
